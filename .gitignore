@@ -1,0 +1,12 @@
+.vs/
+bin/
+obj/
+dist/
+*.user
+*.suo
+*.pdb
+*.ilk
+Mono_*/
+Stereo_*/
+mono_calibration/
+stereo_calibration/
